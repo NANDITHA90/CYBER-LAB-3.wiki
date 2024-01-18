@@ -1,3 +1,13 @@
+# ARP POISONING
+
+- Also known as **ARP spoofing**.
+- It is a **Cyber Attack technique** .
+- Involves manipulating the Address Resolution Protocol (**ARP**).
+- It tricks the network devices into sending data to the attacker instead of the original/actual/intended recipient.
+- ARP is a protocol used to map an IP address to a physical (MAC) address on a local network.
+- It's an attack against an **Ethernet** or **Wi-Fi** network to get between the **Router** and the **Target User**.
+- Sensitive information like **Passwords** can be retrieved using ARP Cache Poisoning Attack.
+
 ##  **(1)** Open KALI LINUX
   - Search for **ETTERCAP** in the Applications.
   - Select **ettercap-graphical**
