@@ -94,8 +94,14 @@
 
 ## **(3)** Sniffing From MOBILE DEVICE
 
-  - Select the IP ADDRESS of the MOBILE and the GATEWAY Address
+  - Select the IP ADDRESS of the MOBILE and the GATEWAY Address.
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/8a71f93c-d38e-418e-9135-ef32e555c709)
+
   - Start the ARP POISONING as mentioned earlier, and we can observe it also captures the Data from my SAMSUNG DEVICE.
+    - Starting by Selecting the Targets
+      - Mobile : 192.168.29.8
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/173cb83c-e9a3-4cde-9e5b-e9e544e95274)
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/7afa9215-d59d-4995-8c36-bbca2d385912)
 
