@@ -4,7 +4,7 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/cbc08480-c460-416e-9192-7f81b2b37b47)
 
-### **(2)** **ETTERCAP**
+### **(2)** ETTERCAP
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/d4856192-ac1e-4f7b-ab46-ca7019cd89bf)
 
