@@ -1,4 +1,4 @@
-# (A)ARP POISONING
+# (A) ARP POISONING
 
 - Also known as **ARP spoofing**.
 - It is a **Cyber Attack technique** .
