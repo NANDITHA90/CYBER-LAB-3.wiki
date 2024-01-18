@@ -9,6 +9,8 @@
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/d4856192-ac1e-4f7b-ab46-ca7019cd89bf)
 
 
+  ### (a) Configuration
+
   - You can configure the SETUP.
   - I'm selecting **eth0** as it's my **Primary Interface**.
 
@@ -16,17 +18,25 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/852a8be2-2f68-4879-b7b5-762e560bf251)
 
+  ### (b) ACCEPT
+
   - After Configuring, **ACCEPT** and then it starts sniffing.
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/f203bfa1-b0f4-4606-8da9-e2d61c14a2c0)
+
+  ### (c) SCAN
 
   - Select **SCAN FOR HOSTS**.
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/1a8f68d6-8036-4917-b921-dd24dbedf421)
 
+  ### (d) HOST LIST
+
   - Click on **HOST LIST**.
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/b9ee6f89-77c3-493c-b753-88564e3d9605)
+
+  ### (e) ADD TARGETS
 
   - Add the Required Target to **Target-1** and **Target-2**.
  
@@ -34,13 +44,19 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/8e32687a-5221-457a-ae77-7e3c2087a27d)
 
+  ### (f) CURRECT TARGETS
+
   - Now we can look at the **current TARGETS** from the **ETTERCAP** Menu
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/15f4fc18-56cd-4e3b-b32d-2f4fe366b36d)
 
+  ### (g) ARP POISONING 
+
   - Select **MITM Menu** > **ARP Poisoning** 
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/21a0da81-70e8-4369-a9d3-06fe6321ce55)
+
+  ### (h) ACCEPT
 
   - Select the required options and click on **OK**
 
@@ -48,9 +64,13 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/1c6500a5-38dd-4ec2-9707-ca966ec96a52)
 
+  ### (i) WEBSITE (NOT SECURE)
+
   - Now we can go to a **Website** that is **NOT SECURE**, and try to give the **LOGIN CREDENTIALS**
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/d24f73a0-e95a-4366-a435-ad8fbd6cce2b)
+
+  ### (j) LOGIN
 
   - After we click on **LOGIN**
 
@@ -66,11 +86,14 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/8027820d-a76e-49f7-b374-f7a29f84ca3e)
 
+  ### (h) DATA COLLECTED
+
   - This is the **Data** that have been Collected :
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/3e708f2b-fcdd-4166-b47b-a3475ff9295c)
 
 ## **(3)** Sniffing From MOBILE DEVICE
+
   - Select the IP ADDRESS of the MOBILE and the GATEWAY Address
   - Start the ARP POISONING as mentioned earlier, and we can observe it also captures the Data from my SAMSUNG DEVICE.
 
