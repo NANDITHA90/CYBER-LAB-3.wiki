@@ -1,10 +1,10 @@
-### **(1)** Open KALI LINUX
+##  **(1)** Open KALI LINUX
   - Search for **ETTERCAP** in the Applications.
   - Select **ettercap-graphical**
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/cbc08480-c460-416e-9192-7f81b2b37b47)
 
-### **(2)** ETTERCAP
+##  **(2)** ETTERCAP
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/d4856192-ac1e-4f7b-ab46-ca7019cd89bf)
 
@@ -70,9 +70,11 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/3e708f2b-fcdd-4166-b47b-a3475ff9295c)
 
-### **(3)** Sniffing From MOBILE DEVICE
+## **(3)** Sniffing From MOBILE DEVICE
   - Select the IP ADDRESS of the MOBILE and the GATEWAY Address
   - Start the ARP POISONING as mentioned earlier, and we can observe it also captures the Data from my SAMSUNG DEVICE.
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/7afa9215-d59d-4995-8c36-bbca2d385912)
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/344d98d7-4d02-422c-9748-4418e4cdf5d2)
 
