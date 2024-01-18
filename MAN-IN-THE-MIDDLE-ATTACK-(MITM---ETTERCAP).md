@@ -108,7 +108,7 @@
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/7afa9215-d59d-4995-8c36-bbca2d385912)
 
   - We can use **WIRESHARK TOOL** to capture the packets.
-  - Also in the **ETTERCAP TOOL**, we can observe the **CRESENTIALS**.
+  - Also in the **ETTERCAP TOOL**, we can observe the **CREDENTIALS**.
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/344d98d7-4d02-422c-9748-4418e4cdf5d2)
 
