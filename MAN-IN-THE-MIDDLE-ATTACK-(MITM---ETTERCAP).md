@@ -98,12 +98,17 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/8a71f93c-d38e-418e-9135-ef32e555c709)
 
-  - Start the ARP POISONING as mentioned earlier, and we can observe it also captures the Data from my SAMSUNG DEVICE.
+  - Start the **ARP POISONING** as mentioned earlier, and we can observe it also captures the Data from my **SAMSUNG DEVICE**.
     - Starting by Selecting the Targets
-      - Mobile : 192.168.29.8
+      - Target : MOBILE
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/173cb83c-e9a3-4cde-9e5b-e9e544e95274)
 
+  - From Mobile Device, open **VULNWEB.COM** and give the **LOGIN CREDENTIALS** 
+
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/7afa9215-d59d-4995-8c36-bbca2d385912)
+
+  - We can use **WIRESHARK TOOL** to capture the packets.
+  - Also in the **ETTERCAP TOOL**, we can observe the **CRESENTIALS**.
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/344d98d7-4d02-422c-9748-4418e4cdf5d2)
 
