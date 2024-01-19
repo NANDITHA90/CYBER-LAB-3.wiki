@@ -124,6 +124,46 @@
 
  
 
+***
 
 # (B) DENIAL OF SERVICE (DOS) ATTACK
       - Using ARP Cache Poisoning attacks
+
+  - About DOS : 
+
+    - **Denial of Service (DoS)** attack is a malicious attempt to **disrupt** the normal functioning of a targeted system, service, or network, rendering it temporarily or indefinitely unavailable.
+    - Disrupting the target's resources, such as bandwidth, processing power, or network connectivity, to make it unavailable to legitimate users.
+    - Flood the target with a high volume of traffic, consuming its available resources and causing a slowdown or complete outage.
+    - Mask the source of the attack by using forged or spoofed IP addresses, making it challenging to trace the origin.
+
+  - **DOS**
+
+    - **Cyber Attack**
+    - **Renders** the Service **Inaccessible**.
+    - **Floods** the **Target** with **traffic**.
+    - Sending it information that **triggers** a **crash**.
+    - Flood attacks occur when the system receives **too much traffic** for the server to **buffer**.
+    - Causes the service to **slow down** and **stop**.
+
+
+# DSN SPOOFING
+    - Attack using ARP Cache Poisoning Attacks
+
+  - About DNS Spoofing
+
+    - Also known as DNS cache poisoning
+    - Cyber attack technique 
+    - Attacker provides false DNS (Domain Name System) information to a DNS resolver. 
+    - It Redirects or intercept network traffic
+    - Leads users to malicious websites or compromising their communication. 
+
+  - Open : `/etc/ettercap/etter.conf` file.
+    - Change the values of : 
+      - ec_uid = 0
+      - ec_gid = 0
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/274e2b9b-cc9f-4139-8220-7d1987d8025f)
+
+    - Remove the # from the below lines :
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/cfbe307b-3884-4b66-ab5f-75eb79cbfcac)
