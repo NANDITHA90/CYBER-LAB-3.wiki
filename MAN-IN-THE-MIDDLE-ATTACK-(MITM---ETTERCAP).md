@@ -214,6 +214,8 @@
 
 ![Screenshot 2024-01-18 234112](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4779406c-4a5e-46b6-8829-83ad27b43238)
 
+  - Gets Activated
+
 ![Screenshot 2024-01-18 234340](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4892fd68-4774-4ce3-b7e1-8b286b15c17e)
 
   - Now : **MITM Menu**
