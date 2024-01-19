@@ -241,3 +241,23 @@
     - Open Ettercap : 
 
 ![Screenshot 2024-01-18 235354](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/cde67343-acb7-4578-b8e0-156c39661faf)
+
+
+
+
+***
+  - Try with Another Domain Name
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/6ef138a1-9a93-47f6-88e8-8862612213e2)
+
+  - Now Check : `vnanditha.com`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/1be9c6fa-82a5-4a52-beaf-dda9ffc56ae4)
+
+  - Now Check : **Ettercap**
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/8409a8e4-7012-429e-8f15-ad0e58684a00)
+
+  - Stop MITM Attack
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/545d07b3-9cc1-48cb-aa75-94f46a833151)
