@@ -146,7 +146,9 @@
     - Causes the service to **slow down** and **stop**.
 
 
-# DSN SPOOFING
+***
+
+# (C) DSN SPOOFING
     - Attack using ARP Cache Poisoning Attacks
 
   - About DNS Spoofing
@@ -167,3 +169,63 @@
     - Remove the # from the below lines :
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/cfbe307b-3884-4b66-ab5f-75eb79cbfcac)
+
+  - Open : `/etc/ettercap/etter.dns` file.
+    - Add the below 2 :
+      - **Website Domain Name** .
+      - Your (**Attacker**) **IP Address**.
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4cab580c-d7b1-491a-81f2-ae97eaade3c5)
+
+  - Save the File.
+  - Start the Server.
+    
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/816fcd05-27fb-497f-8fab-aba4417350ab)
+
+  - Check whether the website is working : `bepractical.tech`
+
+![Screenshot 2024-01-18 233336](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/6745a2a0-36d7-4ad5-b191-85170ddfdcc8)
+
+  - Check the Localhost : `localhost/`
+
+![Screenshot 2024-01-18 235156](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/798ce98a-3ed6-43fe-8ea6-b38ff33b0e94)
+
+  - Now : **ETTERCAP** 
+
+    - Open **Ettercap**
+    - **Configure** the required Setup 
+    - Select **Accept**
+    - **Stop** the Sniffing
+    - **Scan** for the HOSTS
+    - Go to **HOST LIST**
+    - Select **all HOSTS**
+    - **Add** the HOSTS to the **Target**
+
+![Screenshot 2024-01-18 233840](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/5e0d38b8-3703-4e5a-bdfc-aa7178313924)
+
+    - Go to Ettercap Menu
+    - Select Pluggins
+    - Select Manage Pluggins
+    - Select `dns_spoof` (Double Click)
+
+![Screenshot 2024-01-18 234112](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4779406c-4a5e-46b6-8829-83ad27b43238)
+
+![Screenshot 2024-01-18 234340](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4892fd68-4774-4ce3-b7e1-8b286b15c17e)
+
+    - Go to MITM Menu
+    - Select ARP Poisoning
+    - Click OK
+
+![Screenshot 2024-01-18 234606](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/841fdaec-91d0-43bd-a8c6-70f9fa69001a)
+
+    - Start SNIFFING
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/d6936da7-89b1-4b8e-b57f-9fde573eac10)
+
+    - Open the Domain : `bepractical.tech`
+
+![Screenshot 2024-01-18 234937](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/c21f76ee-9ab6-48f3-8b00-7e9174924d82)
+
+    - In Ettercap : 
+
+![Screenshot 2024-01-18 234937](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/b3188d64-5045-4f5f-bb9b-3b3c263c649c)
