@@ -21,7 +21,7 @@
 
   ### (a) Configuration
 
-  - You can configure the SETUP.
+  - You can configure the **SETUP**.
   - I'm selecting **eth0** as it's my **Primary Interface**.
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/d9b4267d-b2ea-4a0f-8bd7-b41a9d9f6de9)
@@ -109,8 +109,8 @@
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/8a71f93c-d38e-418e-9135-ef32e555c709)
 
   - Start the **ARP POISONING** as mentioned earlier, and we can observe it also captures the Data from my **SAMSUNG DEVICE**.
-    - Starting by Selecting the Targets
-      - Target : MOBILE
+    - Starting by Selecting the **Targets**
+      - Target : **MOBILE**
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/173cb83c-e9a3-4cde-9e5b-e9e544e95274)
 
   - From Mobile Device, open **VULNWEB.COM** and give the **LOGIN CREDENTIALS** 
@@ -129,12 +129,13 @@
 # (B) DENIAL OF SERVICE (DOS) 
       - Using ARP Cache Poisoning attacks
 
-  - About DOS : 
+  - About **DOS** : 
 
-    - **Denial of Service (DoS)** attack is a malicious attempt to **disrupt** the normal functioning of a targeted system, service, or network, rendering it temporarily or indefinitely unavailable.
-    - Disrupting the target's resources, such as bandwidth, processing power, or network connectivity, to make it unavailable to legitimate users.
-    - Flood the target with a high volume of traffic, consuming its available resources and causing a slowdown or complete outage.
-    - Mask the source of the attack by using forged or spoofed IP addresses, making it challenging to trace the origin.
+    - **Denial of Service (DoS)** attack is a malicious attempt
+    - **Disrupts** the normal functioning of a targeted system, service, or network, rendering it temporarily or indefinitely unavailable.
+    - Disrupting the target's resources, such as bandwidth, processing power, or network connectivity, to make it **unavailable** to legitimate users.
+    - **Flood** the target with a high volume of traffic, consuming its available resources and causing a slowdown or complete outage.
+    - **Mask** the source of the attack by using forged or spoofed IP addresses, making it challenging to trace the origin.
 
   - **DOS**
 
@@ -160,27 +161,28 @@
 
   - Now : **Ettercap Menu**
 
-    - Go to Ettercap Menu
-    - Select Pluggins
-    - Select Manage Pluggins
+    - Go to **Ettercap** Menu
+    - Select **Pluggins**
+    - Select **Manage Pluggins**
     - Select `dos_attack` (Double Click)
  
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/fa92ca09-1e93-48bd-a685-9ab8f36a121f)
 
   - Now : **MITM Menu**
 
-    - Go to MITM Menu
-    - Select ARP Poisoning
-    - Click OK
-    - Also Start Sniffing
+    - Go to **MITM Menu**
+    - Select **ARP** Poisoning
+    - Click **OK**
+    - Also **Start** Sniffing
  
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/392244f4-1616-40fb-b665-07c9e2d5e0df)
 
   - Now try accessing any Website from the Victim's Side : `google.com`
+    - **NOT SECURE**
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/71a394b9-b2c6-425e-b557-c2220be1e3c9)
 
-  - When DOS is not Implemented or when its deactivated...
+  - When DOS is **not Implemented** or when its **deactivated**...
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/7f7d1b1a-ebad-415c-acb7-dc40fd3bdf5b)
 
@@ -192,16 +194,16 @@
 
   - About DNS Spoofing
 
-    - Also known as DNS cache poisoning
-    - Cyber attack technique 
-    - Attacker provides false DNS (Domain Name System) information to a DNS resolver. 
-    - It Redirects or intercept network traffic
-    - Leads users to malicious websites or compromising their communication. 
+    - Also known as **DNS cache poisoning**
+    - **Cyber-attack** technique 
+    - Attacker provides **false** DNS (Domain Name System) information to a DNS resolver. 
+    - It **Redirects** or intercept network traffic
+    - Leads users to **malicious** websites or compromising their communication. 
 
   - Open : `/etc/ettercap/etter.conf` file.
     - Change the values of : 
-      - ec_uid = 0
-      - ec_gid = 0
+      - **ec_uid = 0**
+      - **ec_gid = 0**
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/274e2b9b-cc9f-4139-8220-7d1987d8025f)
 
@@ -216,18 +218,18 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4cab580c-d7b1-491a-81f2-ae97eaade3c5)
 
-  - Save the File.
-  - Start the Server.
+  - **Save** the File.
+  - **Start** the Server.
     
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/816fcd05-27fb-497f-8fab-aba4417350ab)
 
   - Check whether the website is working : `bepractical.tech`
-    - Victim's Side
+    - **Victim's Side**
 
 ![Screenshot 2024-01-18 233336](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/6745a2a0-36d7-4ad5-b191-85170ddfdcc8)
 
   - Check the Localhost : `localhost/`
-    - Kali Linux
+    - **Kali Linux**
 
 ![Screenshot 2024-01-18 235156](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/798ce98a-3ed6-43fe-8ea6-b38ff33b0e94)
 
@@ -246,33 +248,33 @@
  
   - Now : **Ettercap Menu**
 
-    - Go to Ettercap Menu
-    - Select Pluggins
-    - Select Manage Pluggins
+    - Go to **Ettercap** Menu
+    - Select **Pluggins**
+    - Select **Manage Pluggins**
     - Select `dns_spoof` (Double Click)
 
 ![Screenshot 2024-01-18 234112](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4779406c-4a5e-46b6-8829-83ad27b43238)
 
-  - Gets Activated
+  - Gets **Activated**
 
 ![Screenshot 2024-01-18 234340](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4892fd68-4774-4ce3-b7e1-8b286b15c17e)
 
   - Now : **MITM Menu**
 
-    - Go to MITM Menu
-    - Select ARP Poisoning
-    - Click OK
+    - Go to **MITM** Menu
+    - Select **ARP** Poisoning
+    - Click **OK**
 
 ![Screenshot 2024-01-18 234606](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/841fdaec-91d0-43bd-a8c6-70f9fa69001a)
 
   - Now : **Sniffing**
 
-    - Start SNIFFING by selecting the `start sniffing` button
+    - Start **SNIFFING** by selecting the `start sniffing` button
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/6b5d4561-ff67-4c5e-8052-cc3184b0568f)
 
   - Now : **Domain**
-    - Open the Domain : `bepractical.tech`
+    - Open the **Domain** : `bepractical.tech`
 
 ![Screenshot 2024-01-18 234937](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/c21f76ee-9ab6-48f3-8b00-7e9174924d82)
 
@@ -285,7 +287,7 @@
 
 
 ***
-  - Try with Another Domain Name
+  - Try with **Another** Domain Name
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/6ef138a1-9a93-47f6-88e8-8862612213e2)
 
