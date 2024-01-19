@@ -145,10 +145,45 @@
     - Flood attacks occur when the system receives **too much traffic** for the server to **buffer**.
     - Causes the service to **slow down** and **stop**.
 
+  - Now : **ETTERCAP** 
+
+    - Open **Ettercap**
+    - **Configure** the required Setup 
+    - Select **Accept**
+    - **Stop** the Sniffing
+    - **Scan** for the HOSTS
+    - Go to **HOST LIST**
+    - Select **Victim's IP Address**
+    - **Add** the HOST to the **Target**
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/30826a08-d25c-4ea2-a25c-5e9961e7bd91)
+
+  - Now : **Ettercap Menu**
+
+    - Go to Ettercap Menu
+    - Select Pluggins
+    - Select Manage Pluggins
+    - Select `dos_attack` (Double Click)
+ 
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/fa92ca09-1e93-48bd-a685-9ab8f36a121f)
+
+  - Now : **MITM Menu**
+
+    - Go to MITM Menu
+    - Select ARP Poisoning
+    - Click OK
+    - Also Start Sniffing
+ 
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/392244f4-1616-40fb-b665-07c9e2d5e0df)
+
+  - Now try accessing any Website from the Victim's Side : `google.com`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/71a394b9-b2c6-425e-b557-c2220be1e3c9)
+
 
 ***
 
-# (C) DSN SPOOFING
+# (C) DNS SPOOFING
     - Attack using ARP Cache Poisoning Attacks
 
   - About DNS Spoofing
@@ -262,3 +297,5 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/0b257334-10a9-4883-a28d-9276f46b38c3)
 
+
+***
