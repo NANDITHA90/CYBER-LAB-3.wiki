@@ -126,7 +126,7 @@
 
 ***
 
-# (B) DENIAL OF SERVICE (DOS) ATTACK
+# (B) DENIAL OF SERVICE (DOS) 
       - Using ARP Cache Poisoning attacks
 
   - About DOS : 
