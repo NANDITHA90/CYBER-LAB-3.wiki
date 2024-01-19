@@ -180,6 +180,10 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/71a394b9-b2c6-425e-b557-c2220be1e3c9)
 
+  - When DOS is not Implemented or when its deactivated...
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/7f7d1b1a-ebad-415c-acb7-dc40fd3bdf5b)
+
 
 ***
 
