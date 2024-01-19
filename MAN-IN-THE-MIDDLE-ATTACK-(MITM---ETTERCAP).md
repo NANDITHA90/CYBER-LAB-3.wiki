@@ -183,10 +183,12 @@
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/816fcd05-27fb-497f-8fab-aba4417350ab)
 
   - Check whether the website is working : `bepractical.tech`
+    - Victim's Side
 
 ![Screenshot 2024-01-18 233336](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/6745a2a0-36d7-4ad5-b191-85170ddfdcc8)
 
   - Check the Localhost : `localhost/`
+    - Kali Linux
 
 ![Screenshot 2024-01-18 235156](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/798ce98a-3ed6-43fe-8ea6-b38ff33b0e94)
 
@@ -202,6 +204,8 @@
     - **Add** the HOSTS to the **Target**
 
 ![Screenshot 2024-01-18 233840](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/5e0d38b8-3703-4e5a-bdfc-aa7178313924)
+ 
+  - Now : **Ettercap Menu**
 
     - Go to Ettercap Menu
     - Select Pluggins
@@ -212,20 +216,26 @@
 
 ![Screenshot 2024-01-18 234340](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/4892fd68-4774-4ce3-b7e1-8b286b15c17e)
 
+  - Now : **MITM Menu**
+
     - Go to MITM Menu
     - Select ARP Poisoning
     - Click OK
 
 ![Screenshot 2024-01-18 234606](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/841fdaec-91d0-43bd-a8c6-70f9fa69001a)
 
-    - Start SNIFFING
+  - Now : **Sniffing**
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/d6936da7-89b1-4b8e-b57f-9fde573eac10)
+    - Start SNIFFING by selecting the `start sniffing` button
 
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/6b5d4561-ff67-4c5e-8052-cc3184b0568f)
+
+  - Now : **Domain**
     - Open the Domain : `bepractical.tech`
 
 ![Screenshot 2024-01-18 234937](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/c21f76ee-9ab6-48f3-8b00-7e9174924d82)
 
-    - In Ettercap : 
+  - Now : **Ettercap**
+    - Open Ettercap : 
 
-![Screenshot 2024-01-18 234937](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/b3188d64-5045-4f5f-bb9b-3b3c263c649c)
+![Screenshot 2024-01-18 235354](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/cde67343-acb7-4578-b8e0-156c39661faf)
