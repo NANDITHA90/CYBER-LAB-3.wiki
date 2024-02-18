@@ -122,7 +122,39 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/344d98d7-4d02-422c-9748-4418e4cdf5d2)
 
+
+## **(4)** ICMP Redirect
+
+- **ICMP**
+
+> > ICMP Redirect is a message sent by a router to a host in a network, informing the host that there's a better route for a particular destination network than the one currently being used. This message is sent when a router detects that a packet sent by the host could have been routed more efficiently through a different gateway.
+
+> A host sends a packet to a destination through a router.
+> The router receiving the packet realizes that there is another better route for that packet something like Shortest Path or some less congested route.
+> So, Instead of forwarding the packet without checking, the router sends an ICMP Redirect message back to the host.
+> The ICMP Redirect message contains the IP address of the router that the host should use as a gateway for that particular destination.
+> When the Host receives the ICMP Redirect message, it updates its routing table to use the new gateway for that destination.
+> Future packets destined for that destination will be sent through the newly designated gateway.
+
+> Continuing with ARP Spoofing
+
+- Now : **MITM Menu**
+
+    - Go to **MITM Menu**
+    - Select **ICMP Redirect** 
+    - Click **OK**
+    - Also **Start** Sniffing
+
  
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/158d9174-b5c8-482f-ba36-5ab7dd367a48)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/e3629550-399f-4eee-9db1-efc56ecf66bf)
+
+- Wireshark Captures :
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-3/assets/85455463/02a0664d-59c7-44d9-9e10-284adcb012bb)
+
+> They are getting **REDIRECTED** to the **HOST**
 
 ***
 
