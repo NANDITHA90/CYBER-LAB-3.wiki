@@ -130,10 +130,15 @@
 > > ICMP Redirect is a message sent by a router to a host in a network, informing the host that there's a better route for a particular destination network than the one currently being used. This message is sent when a router detects that a packet sent by the host could have been routed more efficiently through a different gateway.
 
 > A host sends a packet to a destination through a router.
+
 > The router receiving the packet realizes that there is another better route for that packet something like Shortest Path or some less congested route.
+
 > So, Instead of forwarding the packet without checking, the router sends an ICMP Redirect message back to the host.
+
 > The ICMP Redirect message contains the IP address of the router that the host should use as a gateway for that particular destination.
+
 > When the Host receives the ICMP Redirect message, it updates its routing table to use the new gateway for that destination.
+
 > Future packets destined for that destination will be sent through the newly designated gateway.
 
 > Continuing with ARP Spoofing
